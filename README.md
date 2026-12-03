@@ -2,7 +2,7 @@
 
 +   Instructor: [Min-Zheng Shieh](mailto:mzshieh@nycu.edu.tw) mzshieh@nycu.edu.tw
 +   Teaching Assistants: 
-    +   [Ting-Shiuan Guan](mailto:allen.c@nycu.edu.tw) allen.c@nycu.edu.tw (To be confirmed)
+    +   [Ting-Shiuan Guan](mailto:allen.c@nycu.edu.tw) allen.c@nycu.edu.tw
 +   Lectures may be given online via [Google Meet](https://meet.google.com/ukj-mrcw-fyt)
 
 ## Course Objectives
@@ -23,6 +23,13 @@
 + [Lecture 4](https://hackmd.io/@truckski/H1JzgrYC6)
 + [Lecture 5](https://hackmd.io/@truckski/B1vhuUvZR)
 + [Lecture 6](https://hackmd.io/@truckski/BJ4U5IwZ0)
++ [Lecture 7](https://hackmd.io/@truckski/BJpRJhG75)
++ [Lecture 8](https://hackmd.io/@truckski/B1YzxXHNc)
++ [Lecture 9](https://hackmd.io/@truckski/SJs_lmHV9)
++ [Lecture 10](https://hackmd.io/@truckski/ry_KVvAE5)
++ [Lecture 11](https://hackmd.io/@truckski/SkgR4vRV9)
++ [Android Programming 1](https://hackmd.io/@truckski/rypExN7k7e)
++ [Android Programming 2](https://hackmd.io/@truckski/BkIcNO0Jme)
 
 ## 2022 Spring Lecture Notes
 
