@@ -30,6 +30,7 @@
 + [Lecture 11](https://hackmd.io/@truckski/SkgR4vRV9)
 + [Android Programming 1](https://hackmd.io/@truckski/rypExN7k7e)
 + [Android Programming 2](https://hackmd.io/@truckski/BkIcNO0Jme)
++ [Android Programming 3](https://hackmd.io/@truckski/H1c1PoDlXe)
 
 ## 2022 Spring Lecture Notes
 
